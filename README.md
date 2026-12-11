@@ -28,7 +28,7 @@
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/SHRUTIkrii/Smart-Expense-Tracker)
 ```
 
 ### 2. Open the project folder
@@ -52,10 +52,8 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## 📸 Project Preview
-<img width="1920" height="1080" alt="Screenshot (193)" src="https://github.com/user-attachments/assets/161c4db6-80bd-428b-8c11-8838d112866d" />
-
-<img width="1920" height="1080" alt="Screenshot (195)" src="https://github.com/user-attachments/assets/a1d79239-bfda-4a86-b761-b05e3aa9daab" />
-<img width="1920" height="1080" alt="Screenshot (194)" src="https://github.com/user-attachments/assets/be0cf334-7c86-4711-95bd-709ec590701d" />
+<img width="1683" height="905" alt="Screenshot (192)" src="https://github.com/user-attachments/assets/b47f9876-5b9c-4adb-b884-f5bd8dcc83c8" />
+<img width="1920" height="1080" alt="Screenshot (193)" src="https://github.com/user-attachments/assets/1c5f88cf-998c-42f4-aac8-b934392a9541" />
 
 
 ## 🌐 Live Demo
