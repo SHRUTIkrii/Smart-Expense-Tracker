@@ -57,8 +57,7 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 
 ## 🌐 Live Demo
-
-Coming Soon!
+https://smart-expense-tracker-git-main-shri-3ce4.vercel.app
 
 ## 👩‍💻 Author
 
